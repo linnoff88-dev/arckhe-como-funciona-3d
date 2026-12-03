@@ -1,10 +1,10 @@
 # como-funciona-3d
 
-![Como funciona 3D: seu roteiro vira filme](guia/assets/banner.jpg)
+![Como funciona 3D: seu roteiro vira filme](capa/capa.png)
 
 **Você conta o assunto. A IA monta as peças. Sai um filme 3D.** Um motor grátis que faz filmes de desenho animado em 3D, daqueles que desmontam um objeto e mostram o que tem dentro.
 
-[English](README.en.md) · [Español](README.es.md) · [Guia](https://inematds.github.io/como-funciona-3d/guia/) · [Construir do zero (playbook)](PLAYBOOK.md)
+[English](README.en.md) · [Español](README.es.md) · [Guia](https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/) · [Construir do zero (playbook)](PLAYBOOK.md)
 
 ## O que é
 
@@ -15,7 +15,7 @@ O kit traz dois filmes: **drone** (2 min 3 s, 25 falas) e **modelo** (uma lanter
 ## Como começar: cole este pedido na sua IA
 
 ```
-Leia o repositório https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md e CLAUDE.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-como-funciona-3d (README.md, PLAYBOOK.md e CLAUDE.md).
 Quero um filme 3D curto explicando como funciona: <SEU ASSUNTO>.
 Antes de mexer em qualquer coisa: confira se o meu computador tem o que precisa, diga em linguagem simples o que
 falta e me mostre o roteiro com as falas e a lista de peças. Só instale ou crie arquivos depois do meu sim.
@@ -29,7 +29,7 @@ Depois siga o PLAYBOOK, me mostre as fotos das peças antes de animar e a folha 
 **Testado em:** Linux (Ubuntu, ARM64) com Node 24, Python 3.12, FFmpeg 6.1, Playwright 1.64 e placa NVIDIA. Windows e macOS não foram testados.
 
 ```bash
-git clone https://github.com/inematds/como-funciona-3d && cd como-funciona-3d
+git clone https://github.com/linnoff88-dev/arckhe-como-funciona-3d && cd como-funciona-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/novo.mjs meu-filme "Como funciona meu assunto"
@@ -83,4 +83,4 @@ Com a sua gravação, o tempo de cada palavra é **estimado** pelo tamanho dela 
 - Não é um botão. Peça nova dá trabalho, e conferir faz parte.
 - O estilo é desenho animado, não foto.
 
-Licença MIT (código). Fonte Sora sob a SIL Open Font License. O logo INEMA.CLUB em `motor/marca/` é marca do INEMA: troque pelo seu.
+Licença MIT (código). Fonte Sora sob a SIL Open Font License. O logo ARCKHÉ AI em `motor/marca/` é marca do ARCKHÉ AI: troque pelo seu.

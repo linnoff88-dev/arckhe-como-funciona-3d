@@ -1,6 +1,6 @@
 // cartela.js — o que fica por cima do 3D: legenda que acompanha a fala, etiquetas, fichas e setas. Desenha em canvas 2D.
 import { V, limita, suave, mola, trecho } from './oficina.js';
-const AZ = '#5fd8ff', AM = '#FACC15', LR = '#ffb347', TINTA = '#17131f';
+const AZ = '#5fd8ff', AM = '#6C67BD', LR = '#ffb347', TINTA = '#17131f';
 export class Cartela {
   constructor(L, A) { this.L = L; this.A = A; this.c = document.createElement('canvas'); this.c.width = L; this.c.height = A; this.x = this.c.getContext('2d', { willReadFrequently: true }); /* um rasterizador só do começo ao fim: o quadro se repete */ }
   limpa(cam) { this.x.reset(); /* sem herdar traço ou fonte do quadro anterior */ this.cam = cam; }

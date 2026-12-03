@@ -36,7 +36,7 @@ testes/rodar.sh        o portão
 
 ### Passo 1 — Baixar e preparar · 🧠 você
 ```bash
-git clone https://github.com/inematds/como-funciona-3d && cd como-funciona-3d
+git clone https://github.com/linnoff88-dev/arckhe-como-funciona-3d && cd como-funciona-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 ```

@@ -1,34 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Como funciona 3D: você conta o assunto, sai um filme 3D</title>
-<meta name="description" content="Motor grátis do INEMA que transforma um roteiro em filme 3D de desenho animado. Cada peça entra junto com a fala. Veja o filme do drone e faça o seu.">
+<meta name="description" content="Motor grátis do ARCKHÉ AI que transforma um roteiro em filme 3D de desenho animado. Cada peça entra junto com a fala. Veja o filme do drone e faça o seu.">
 <meta property="og:title" content="Como funciona 3D: você conta o assunto, sai um filme 3D">
-<meta property="og:description" content="Motor grátis do INEMA que transforma um roteiro em filme 3D de desenho animado. Cada peça entra junto com a fala. Veja o filme do drone e faça o seu.">
-<meta property="og:image" content="https://inematds.github.io/como-funciona-3d/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/como-funciona-3d/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/como-funciona-3d/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/como-funciona-3d/guia/es/">
+<meta property="og:description" content="Motor grátis do ARCKHÉ AI que transforma um roteiro em filme 3D de desenho animado. Cada peça entra junto com a fala. Veja o filme do drone e faça o seu.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-como-funciona-3d/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -38,7 +39,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -50,7 +51,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -59,11 +60,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -156,7 +157,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -193,7 +194,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -275,12 +276,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -359,21 +360,21 @@
   .filme video{width:100%;border-radius:16px;border:1px solid var(--line);display:block;background:#000}
   .jeito-l.larga{grid-template-columns:1fr}
   @media (max-width:640px){.tabela-wrap{background:none}.tabela{min-width:0}.tabela thead th:first-child{display:none}.tabela tr{display:grid;grid-template-columns:1fr 1fr}.tabela tbody th{grid-column:1/-1;white-space:normal;padding-bottom:0}.tabela tbody td{border-top:none;overflow-wrap:anywhere}.tabela-wrap::before{display:none}}
-  .so-cel{display:none;position:relative}.so-cel b{position:absolute;background:#0c0c10;color:#FACC15;font:800 .75rem Sora,sans-serif;padding:.35em .6em;border-radius:6px}
+  .so-cel{display:none;position:relative}.so-cel b{position:absolute;background:#0a0a14;color:#6C67BD;font:800 .75rem Sora,sans-serif;padding:.35em .6em;border-radius:6px}
   @media (max-width:640px){.so-pc{display:none}.so-cel{display:block}}
   @media (max-width:900px){.hero .wrap{grid-template-areas:"top" "f2" "bot" "f1"}.manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}.filme{grid-template-columns:1fr}.filme video{max-width:320px;margin:0 auto}}
 </style>
 </head>
 <body>
 <div class="topo"><div class="wrap">
-  <span class="marca"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep" aria-hidden="true">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="marca"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep" aria-hidden="true">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d" target="_blank" rel="noopener">PRO</a></span>
   <nav class="menu" aria-label="Seções"><a href="#filme">O filme</a><a href="#partes">As 4 ideias</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" href="./" aria-current="true">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top"><h1><span class="marcao"><span class="vigia">Como funciona 3D</span> <span class="esp">motor grátis</span></span><span class="vh">: </span><span class="manchete"><span class="l">Você conta o assunto.</span> <span class="l">A IA monta as peças.</span> <span class="l"><em>Sai um filme 3D.</em></span></span></h1>
   <p class="lead">O como-funciona-3d é um motor grátis (o programa que desenha o filme) que transforma um roteiro em filme 3D de desenho animado, em pé, para celular. É daqueles que abrem um objeto e mostram o que tem dentro. Você confere, e cada peça entra junto com a fala.</p></div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Como funciona 3D: seu roteiro vira filme" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Como funciona 3D: seu roteiro vira filme" width="1400" height="788"></figure>
   <div class="h-bot"><div class="cta"><a class="btn" id="copiarTopo" href="#comecar">Copiar o pedido e começar</a><a class="btn ghost" href="#filme">Ver o filme do drone</a></div>
   <ul class="fatos"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Você cola um pedido e a IA escreve o código.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa de um computador e da assinatura do Claude ou do Codex.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Medido: o drone tem 2 min 3 s. Só o desenho final levou 151 segundos, com placa NVIDIA. Montar as peças leva bem mais.</span></li></ul></div>
   <figure class="f1"><img src="assets/hero.jpg" alt="O drone do filme aberto em camadas: hélices, motores, placa, madeira, carcaça e câmera" width="1000" height="796"></figure>
@@ -391,7 +392,7 @@
   <article class="pub"><img src="assets/quem-professor.jpg" alt="Professora mostra à turma uma lanterna 3D aberta por dentro" loading="lazy" width="760" height="506"><h3>Você ensina</h3><p>Quer mostrar a pilha, o caminho e a luz em vez de só contar. Cada fala vira uma cena.</p><p class="usa">Usa: <b>o roteiro por falas</b></p></article>
   <article class="pub"><img src="assets/quem-negocio.jpg" alt="Dono de oficina mostra a um cliente um produto 3D aberto em camadas" loading="lazy" width="760" height="506"><h3>Você vende um produto</h3><p>Quer mostrar ao cliente o que ele não vê: o que está por dentro e por que é bom.</p><p class="usa">Usa: <b>as peças em camadas</b></p></article>
 </div></div></section>
-<section id="passos"><div class="wrap"><figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="Do roteiro ao filme em seis etapas" loading="lazy" width="1400" height="788"></figure><hr class="risco">
+<section id="passos"><div class="wrap"><figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="Do roteiro ao filme em seis etapas" loading="lazy" width="1400" height="788"></figure><hr class="risco">
   <p class="kicker">Como funciona</p><h2>Do roteiro ao filme, em 6 passos</h2><div class="passos">
   <article class="passo"><header><span class="n">1</span><h3>Escreva as falas</h3></header><div class="quem"><span class="tag ">Você</span><p>Conta o assunto e confere as falas.</p></div><div class="quem"><span class="tag ia">A IA</span><p>Escreve o roteiro em falas curtas.</p></div><p class="porque"><span>Por quê</span>O filme inteiro nasce do que é dito.</p></article>
   <article class="passo"><header><span class="n">2</span><h3>Grave a voz</h3></header><div class="quem"><span class="tag ">Você</span><p>Grava uma faixa por fala, até no celular, ou ensaia em silêncio.</p></div><div class="quem"><span class="tag vigia">O programa</span><p>Divide o tempo de cada fala entre as palavras. É uma estimativa: no filme do drone, cada palavra foi medida por transcrição, que fica fora do kit.</p></div><p class="porque"><span>Por quê</span>A peça entra junto com a fala. Se ficar um pouco fora, você pede o ajuste.</p></article>
@@ -417,8 +418,8 @@
 <section id="comecar"><div class="wrap"><div class="col"><p class="kicker">Na prática</p><h2>Para começar, cole este pedido na sua IA</h2>
   <ol class="tres"><li><p>Abra o <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> ou o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> numa pasta nova e vazia.</p></li><li><p>Troque o assunto e cole o pedido.</p></li><li><p>Confira o roteiro, as fotos das peças e a folha de quadros. Diga sim só quando gostar.</p></li></ol>
   <div class="pedido"><div class="pedido-barra"><p>Depois de colar, troque [SEU ASSUNTO] pelo seu.</p><button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar o pedido</span></button></div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/como-funciona-3d (README, PLAYBOOK e CLAUDE). Quero um filme 3D curto explicando como funciona: [SEU ASSUNTO]. Antes de mexer em qualquer coisa, confira se o meu computador tem o que precisa, diga em linguagem simples o que falta e me mostre o roteiro com as falas e a lista de peças. Só instale ou crie arquivos depois do meu sim. Depois siga o PLAYBOOK, me mostre as fotos das peças antes de animar e a folha de quadros antes do filme.</pre></div><span class="vh" id="aviso" role="status" aria-live="polite"></span>
-  <div class="cartoes3"><div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Assista ao filme e às quatro ideias acima. Não há versão online para usar.</p></div><div class="bloco"><h3>Onde baixar?</h3><p class="mut">No repositório: <a href="https://github.com/inematds/como-funciona-3d" target="_blank" rel="noopener">github.com/inematds/como-funciona-3d</a></p></div><div class="bloco"><h3>É técnico?</h3><p class="mut">A instalação está no <a href="https://github.com/inematds/como-funciona-3d#instalação-técnica" target="_blank" rel="noopener">README</a>. Para construir do zero, siga o <a href="https://github.com/inematds/como-funciona-3d/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div></div></div></div></section>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-como-funciona-3d (README, PLAYBOOK e CLAUDE). Quero um filme 3D curto explicando como funciona: [SEU ASSUNTO]. Antes de mexer em qualquer coisa, confira se o meu computador tem o que precisa, diga em linguagem simples o que falta e me mostre o roteiro com as falas e a lista de peças. Só instale ou crie arquivos depois do meu sim. Depois siga o PLAYBOOK, me mostre as fotos das peças antes de animar e a folha de quadros antes do filme.</pre></div><span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3"><div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Assista ao filme e às quatro ideias acima. Não há versão online para usar.</p></div><div class="bloco"><h3>Onde baixar?</h3><p class="mut">No repositório: <a href="https://github.com/linnoff88-dev/arckhe-como-funciona-3d" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-como-funciona-3d</a></p></div><div class="bloco"><h3>É técnico?</h3><p class="mut">A instalação está no <a href="https://github.com/linnoff88-dev/arckhe-como-funciona-3d#instalação-técnica" target="_blank" rel="noopener">README</a>. Para construir do zero, siga o <a href="https://github.com/linnoff88-dev/arckhe-como-funciona-3d/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div></div></div></div></section>
 <section id="video"><div class="wrap"><p class="kicker">Vídeos</p><h2>O vídeo explicativo vem aí</h2>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <p class="sub">Ele está em produção. Enquanto isso, <a href="#filme">assista ao filme do drone</a>.</p></div></section>
@@ -428,11 +429,11 @@
 <section id="perguntas"><div class="wrap"><div class="col"><p class="kicker">Perguntas</p><h2>Perguntas antes de começar</h2><div class="faq">
   <details><summary>Preciso programar?</summary><p>Não precisa escrever código: a IA escreve. Você precisa olhar, apontar o erro e pedir de novo.</p></details>
   <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. A IA entra pela assinatura que você já tiver.</p></details>
-  <details><summary>Posso usar o filme no meu canal?</summary><p>O código tem licença MIT, que permite usar e mudar. Troque o logo do INEMA pelo seu no final do filme.</p></details>
+  <details><summary>Posso usar o filme no meu canal?</summary><p>O código tem licença MIT, que permite usar e mudar. Troque o logo do ARCKHÉ AI pelo seu no final do filme.</p></details>
   <details><summary>Faz vídeo deitado?</summary><p>Hoje o kit sai em pé, 1080 por 1920. Deitado não foi feito.</p></details></div></div></div></section>
-<section class="fecho"><div class="wrap"><h2>O que você queria ver desmontado em 3D?</h2><p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div></div></section>
+<section class="fecho"><div class="wrap"><h2>O que você queria ver desmontado em 3D?</h2><p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-como-funciona-3d</a>, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div></div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Rodapé"><span>Como funciona 3D · kit do INEMA</span><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><a href="https://github.com/inematds/como-funciona-3d" target="_blank" rel="noopener">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
+<footer><div class="wrap"><nav aria-label="Rodapé"><span>Como funciona 3D · kit do ARCKHÉ AI</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-como-funciona-3d" target="_blank" rel="noopener">ARCKHÉ AI</a><a href="https://github.com/linnoff88-dev/arckhe-como-funciona-3d" target="_blank" rel="noopener">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
 <script>
 (function(){
   /* tema: sai do topo e vai para o rodapé */

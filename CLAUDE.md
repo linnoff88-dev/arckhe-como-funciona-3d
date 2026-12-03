@@ -1,7 +1,7 @@
 # CLAUDE.md — como-funciona-3d
 
 - Baixou o kit? Trabalhe na sua cópia, com o seu próprio git. Não é preciso publicar nada para fazer um filme.
-- Só para quem mantém `inematds/como-funciona-3d`: autor dos commits `inematds`, publicar = git push.
+- Só para quem mantém `linnoff88-dev/como-funciona-3d`: autor dos commits `linnoff88-dev`, publicar = git push.
 - **motor/ não conhece o assunto.** Tudo que é do filme mora em `filmes/<nome>/`. `bash testes/rodar.sh <filme>` confere.
 - Tudo é conta pura de `t`: nada de `Math.random()`, relógio ou estado acumulado entre quadros.
 - Mudou o fluxo → atualizar "O processo, do início ao fim" do README e o PLAYBOOK.md no mesmo commit.

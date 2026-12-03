@@ -1,10 +1,10 @@
 # como-funciona-3d
 
-![Como funciona 3D: your script becomes a film](guia/assets/banner-en.jpg)
+![Como funciona 3D: your script becomes a film](guia/assets/capa/capa.png)
 
 **You tell it the topic. The AI builds the parts. Out comes a 3D film.** A free engine that makes 3D cartoon films, the kind that take an object apart and show what's inside.
 
-[English](README.en.md) · [Español](README.es.md) · [Guide](https://inematds.github.io/como-funciona-3d/guia/en/) · [Build from scratch (playbook)](PLAYBOOK.md) (in Portuguese)
+[English](README.en.md) · [Español](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/en/) · [Build from scratch (playbook)](PLAYBOOK.md) (in Portuguese)
 
 ## What it is
 
@@ -15,7 +15,7 @@ The kit comes with two films: **drone** (2 min 3 s, 25 lines) and **modelo** (a 
 ## How to start: paste this request into your AI
 
 ```
-Read the repository https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md and CLAUDE.md).
+Read the repository https://github.com/linnoff88-dev/arckhe-como-funciona-3d (README.md, PLAYBOOK.md and CLAUDE.md).
 I want a short 3D film explaining how this works: <YOUR TOPIC>.
 Before touching anything: check that my computer has what it needs, tell me in plain language what
 is missing, and show me the script with the lines and the list of parts. Only install or create files after I say yes.
@@ -29,7 +29,7 @@ Then follow the PLAYBOOK, show me the photos of the parts before animating and t
 **Tested on:** Linux (Ubuntu, ARM64) with Node 24, Python 3.12, FFmpeg 6.1, Playwright 1.64, and an NVIDIA GPU. Windows and macOS were not tested.
 
 ```bash
-git clone https://github.com/inematds/como-funciona-3d && cd como-funciona-3d
+git clone https://github.com/linnoff88-dev/arckhe-como-funciona-3d && cd como-funciona-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/novo.mjs meu-filme "How my topic works"
@@ -83,4 +83,4 @@ With your own recording, the timing of each word is **estimated** from the lengt
 - It is not a button. A new part takes work, and checking is part of it.
 - The style is cartoon, not photo.
 
-MIT license (code). Sora font under the SIL Open Font License. The INEMA.CLUB logo in `motor/marca/` is an INEMA brand: replace it with yours.
+MIT license (code). Sora font under the SIL Open Font License. The ARCKHÉ AI logo in `motor/marca/` is an ARCKHÉ AI brand: replace it with yours.

@@ -50,7 +50,7 @@ export const MAT = {
   cinza: pincel({ cor: '#a9aeb8', brilho: 0.45 }),
   cinzaEsc: pincel({ cor: '#6b7079', brilho: 0.45 }),
   branco: pincel({ cor: '#f3f1ea', brilho: 0.3 }),
-  vermelho: pincel({ cor: '#dd3f3a', brilho: 0.55 }), azul: pincel({ cor: '#3565d6', brilho: 0.6 }), amarelo: pincel({ cor: '#facc15', brilho: 0.5 }), laranja: pincel({ cor: '#f58a2c', brilho: 0.5 }),
+  vermelho: pincel({ cor: '#dd3f3a', brilho: 0.55 }), azul: pincel({ cor: '#3565d6', brilho: 0.6 }), amarelo: pincel({ cor: '#6c67bd', brilho: 0.5 }), laranja: pincel({ cor: '#f58a2c', brilho: 0.5 }),
   verdePlaca: pincel({ cor: '#1f8a5a', brilho: 0.35 }), ouro: pincel({ cor: '#efc04a', brilho: 0.8, metal: 0.4 }), prata: pincel({ cor: '#cfd5de', brilho: 0.7, metal: 0.4 }),
 };
 

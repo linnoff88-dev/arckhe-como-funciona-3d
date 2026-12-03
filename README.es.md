@@ -1,10 +1,10 @@
 # como-funciona-3d
 
-![Como funciona 3D: tu guion se convierte en película](guia/assets/banner-es.jpg)
+![Como funciona 3D: tu guion se convierte en película](guia/assets/capa/capa.png)
 
 **Tú cuentas el tema. La IA arma las piezas. Sale una película 3D.** Un motor gratis que hace películas de dibujos animados en 3D, de esas que desarman un objeto y muestran lo que tiene adentro.
 
-[English](README.en.md) · [Español](README.es.md) · [Guía](https://inematds.github.io/como-funciona-3d/guia/es/) · [Construir desde cero (playbook)](PLAYBOOK.md) (en portugués)
+[English](README.en.md) · [Español](README.es.md) · [Guía](https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/es/) · [Construir desde cero (playbook)](PLAYBOOK.md) (en portugués)
 
 ## Qué es
 
@@ -15,7 +15,7 @@ El kit trae dos películas: **drone** (2 min 3 s, 25 frases) y **modelo** (una l
 ## Cómo empezar: pega este pedido en tu IA
 
 ```
-Lee el repositorio https://github.com/inematds/como-funciona-3d (README.md, PLAYBOOK.md y CLAUDE.md).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-como-funciona-3d (README.md, PLAYBOOK.md y CLAUDE.md).
 Quiero una película 3D corta que explique cómo funciona: <TU TEMA>.
 Antes de tocar cualquier cosa: revisa si mi computadora tiene lo que hace falta, dime en lenguaje simple lo que
 falta y muéstrame el guion con las frases y la lista de piezas. Solo instala o crea archivos después de mi sí.
@@ -29,7 +29,7 @@ Después sigue el PLAYBOOK, muéstrame las fotos de las piezas antes de animar y
 **Probado en:** Linux (Ubuntu, ARM64) con Node 24, Python 3.12, FFmpeg 6.1, Playwright 1.64 y tarjeta NVIDIA. Windows y macOS no fueron probados.
 
 ```bash
-git clone https://github.com/inematds/como-funciona-3d && cd como-funciona-3d
+git clone https://github.com/linnoff88-dev/arckhe-como-funciona-3d && cd como-funciona-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/novo.mjs meu-filme "Cómo funciona mi tema"
@@ -83,4 +83,4 @@ Con tu grabación, el tiempo de cada palabra se **estima** por el largo de la pa
 - No es un botón. Una pieza nueva da trabajo, y revisar es parte del proceso.
 - El estilo es dibujo animado, no foto.
 
-Licencia MIT (código). Fuente Sora bajo la SIL Open Font License. El logo INEMA.CLUB en `motor/marca/` es marca de INEMA: cámbialo por el tuyo.
+Licencia MIT (código). Fuente Sora bajo la SIL Open Font License. El logo ARCKHÉ AI en `motor/marca/` es marca de ARCKHÉ AI: cámbialo por el tuyo.

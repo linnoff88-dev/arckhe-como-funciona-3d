@@ -8,5 +8,5 @@ __pycache__/
 filmes/*/voz/
 longrun/
 __pycache__/
-guia/assets/quem-*.png
-guia/assets/banner*.png
+guia/assets/quem-# *.png
+guia/assets/banner# *.png
