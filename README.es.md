@@ -1,6 +1,6 @@
 # como-funciona-3d
 
-![Como funciona 3D: tu guion se convierte en película](guia/assets/capa/capa.png)
+![Como funciona 3D: tu guion se convierte en película](https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/)
 
 **Tú cuentas el tema. La IA arma las piezas. Sale una película 3D.** Un motor gratis que hace películas de dibujos animados en 3D, de esas que desarman un objeto y muestran lo que tiene adentro.
 

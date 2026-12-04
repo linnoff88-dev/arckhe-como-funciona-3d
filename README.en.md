@@ -1,6 +1,6 @@
 # como-funciona-3d
 
-![Como funciona 3D: your script becomes a film](guia/assets/capa/capa.png)
+![Como funciona 3D: your script becomes a film](https://linnoff88-dev.github.io/arckhe-como-funciona-3d/guia/)
 
 **You tell it the topic. The AI builds the parts. Out comes a 3D film.** A free engine that makes 3D cartoon films, the kind that take an object apart and show what's inside.
 
