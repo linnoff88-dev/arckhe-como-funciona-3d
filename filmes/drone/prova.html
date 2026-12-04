@@ -1,5 +1,4 @@
-<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Sora;src:url(../../motor/fontes/Sora.ttf);font-weight:100 900}</style><body style="margin:0"><canvas id="c"></canvas><script type="module">
-import {THREE,MAT,grupo,malha,mesa,V,caixa} from '../../motor/oficina.js'; import {Desenhista,comum} from '../../motor/tinta.js'; import {praca,sala} from '../../motor/cenarios.js'; import * as P from './pecas.js';
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Sora;src:url(../../motor/fontes/Sora.ttf);font-weight:100 900}</style><body style="margin:0"><canvas id="c"></canvas><script type="module"> import {THREE,MAT,grupo,malha,mesa,V,caixa} from '../../motor/oficina.js'; import {Desenhista,comum} from '../../motor/tinta.js'; import {praca,sala} from '../../motor/cenarios.js'; import * as P from './pecas.js';
 await document.fonts.load('800 50px Sora');const c=document.getElementById('c'),d=new Desenhista(c,1080,1920,2); const cena=new THREE.Scene(); comum.uSol.value.set(-.5,.72,.56).normalize();
 const pr=praca(cena),sl=sala(cena); const me=mesa(cena); const cam=new THREE.PerspectiveCamera(36,1080/1920,.05,400);
 const dr=grupo(cena,[0,.3,0]); P.chassi(dr); const ms=P.PONTA.map(([x,z])=>P.motor(dr,{p:[x,P.ESP,-z]})); const hs=P.PONTA.map(([x,z],i)=>P.helice(dr,i%2?1:-1,{p:[x,P.ESP+.325,-z]}));
@@ -17,5 +16,4 @@ const VI={ motor(){ms.forEach(m=>m.userData.tampa.visible=false);hs.forEach(h=>h
  controle(){ct.visible=true;ct.rotation.x=.5;olha(.6,2.3,9,0,-.35,1,42)},
  sala(){pr.visible=false;sl.visible=true;me.visible=false;blocos.forEach(b=>b.visible=false);o.visible=true;dr.position.y=1;hs.forEach((h,i)=>P.giraHelice(h,i,1));olha(.8,3.4,11.5,0,.7,0,56)} };
 window.VISTAS=Object.keys(VI);window.foto=v=>{base();VI[v]();d.desenha(cena,cam,1,{c:V(0,-1,0),r:v=='sala'?11:9});return c.toDataURL('image/jpeg',.93)};
-const gl=d.r.getContext(),e=gl.getExtension('WEBGL_debug_renderer_info');window.GPU=gl.getParameter(e.UNMASKED_RENDERER_WEBGL);window.PRONTO=true;
-</script>
+const gl=d.r.getContext(),e=gl.getExtension('WEBGL_debug_renderer_info');window.GPU=gl.getParameter(e.UNMASKED_RENDERER_WEBGL);window.PRONTO=true; </script> </body>
